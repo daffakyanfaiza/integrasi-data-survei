@@ -1,0 +1,17 @@
+# Data pengguna: jangan pernah masuk repo
+data_lokal*/
+*.db
+*.db-wal
+*.db-shm
+db_key.txt
+*.sav
+*.gguf
+.streamlit/secrets.toml
+
+# Kecuali data fiktif bawaan
+!demo/data/*.sav
+
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+.venv/

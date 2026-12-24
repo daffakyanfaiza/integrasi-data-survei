@@ -1,0 +1,26 @@
+{
+ "BM25 saja": {
+  "penyetelan": {
+   "jumlah": 50,
+   "pertama": 30,
+   "tiga_teratas": 41
+  },
+  "uji": {
+   "jumlah": 40,
+   "pertama": 16,
+   "tiga_teratas": 24
+  }
+ },
+ "BM25 + model dari contoh pertanyaan": {
+  "penyetelan": {
+   "jumlah": 50,
+   "pertama": 39,
+   "tiga_teratas": 46
+  },
+  "uji": {
+   "jumlah": 40,
+   "pertama": 29,
+   "tiga_teratas": 36
+  }
+ }
+}

@@ -1,0 +1,119 @@
+{
+  "nama": "Kepuasan layanan publik",
+  "deskripsi": "Survei kepuasan warga terhadap layanan kota: transportasi, kesehatan, kebersihan, air bersih, dan administrasi.",
+  "ambang_cocok": 0.8,
+  "ambang_review": 0.5,
+  "topik": {
+    "layanan": {
+      "TRANSPORTASI": "\\b(angkutan|transportasi|bus|halte)\\b",
+      "KEBERSIHAN": "\\b(sampah|kebersihan)\\b",
+      "AIR_BERSIH": "\\bair\\s+(bersih|minum|pam)\\b",
+      "PENDIDIKAN": "\\b(sekolah|pendidikan)\\b",
+      "TAMAN": "\\b(taman|ruang terbuka)\\b",
+      "PUSKESMAS": "\\bpuskesmas\\b",
+      "RUMAH_SAKIT": "\\brumah sakit\\b",
+      "KTP": "\\bktp\\b",
+      "KARTU_KELUARGA": "\\bkartu keluarga\\b",
+      "PERIZINAN": "\\b(perizinan|izin usaha)\\b"
+    },
+    "aspek": {
+      "BIAYA": "\\b(biaya|tarif|harga|ongkos|iuran)\\b",
+      "WAKTU": "\\b(waktu tunggu|lama(nya)? (menunggu|antre|antrean)|kecepatan|ketepatan waktu|tepat waktu)\\b",
+      "PETUGAS": "\\b(petugas|keramahan|kesopanan|pegawai)\\b",
+      "KEAMANAN": "\\b(aman|keamanan)\\b",
+      "KENYAMANAN": "\\b(nyaman|kenyamanan)\\b"
+    },
+    "periode": {
+      "SETAHUN_LALU": "\\b(tahun lalu|setahun (yang )?lalu)\\b",
+      "SETAHUN_DEPAN": "\\b(tahun depan|setahun (ke depan|mendatang))\\b"
+    },
+    "cakupan": {
+      "NASIONAL": "\\bnasional\\b",
+      "PROVINSI": "\\bprovinsi\\b",
+      "KABUPATEN_KOTA": "\\b(kabupaten|kota)\\b",
+      "DESA_KELURAHAN": "\\b(desa|kelurahan)\\b"
+    },
+    "saluran": {
+      "MEDIA_SOSIAL": "\\bmedia sosial\\b",
+      "TELEVISI": "\\b(tv|televisi)\\b",
+      "RADIO": "\\bradio\\b",
+      "KORAN": "\\b(koran|surat kabar)\\b"
+    }
+  },
+  "sinonim": [
+    [
+      "\\b(ibu\\s*/\\s*bapak|bapak\\s*/\\s*ibu|ibu|bapak|saudara|anda)\\b",
+      "anda"
+    ],
+    [
+      "\\bkota\\b",
+      "kabupaten"
+    ],
+    [
+      "\\b(angkutan umum|transportasi umum|transportasi publik)\\b",
+      "angkutan umum"
+    ],
+    [
+      "\\b(tarif|ongkos)\\b",
+      "biaya"
+    ]
+  ],
+  "kelompok_ikut_nama": [],
+  "kelompok_penentu_section": [],
+  "evaluasi_entitas": [
+    {
+      "jenis": "ALASAN_TIDAK_PUAS",
+      "pola": "\\b(?:apa yang membuat|mengapa|apa alasan)\\b.*\\b(?:tidak|kurang) puas\\b.*\\b(?:dengan|terhadap)\\s+(?:layanan\\s+)?(?P<entitas>(?-i:[A-Z])[^?,.]{1,58}?)\\s*\\??$"
+    },
+    {
+      "jenis": "KEPUASAN",
+      "pola": "\\bpuas\\b.*\\b(?:dengan|terhadap)\\s+(?:layanan\\s+)?(?P<entitas>(?-i:[A-Z])[^?,.]{1,58}?)\\s*\\??$"
+    },
+    {
+      "jenis": "PERNAH_PAKAI",
+      "pola": "\\bpernah\\s+(?:menggunakan|memakai|berkunjung ke|mengunjungi)\\s+(?:layanan\\s+)?(?P<entitas>(?-i:[A-Z])[^?,.]{1,58}?)\\s*\\??$"
+    },
+    {
+      "jenis": "REKOMENDASI",
+      "pola": "\\bmerekomendasikan\\s+(?:layanan\\s+)?(?P<entitas>(?-i:[A-Z])[^?,.]{1,58}?)(?:\\s+(?:kepada|ke)\\b.*)?\\s*\\??$"
+    },
+    {
+      "jenis": "SIFAT",
+      "pola": "\\bapakah\\s+(?:layanan\\s+)?(?P<entitas>(?-i:[A-Z])[^?,.]{1,58}?)\\s+(?:tergolong|termasuk)\\s+(?P<sifat>[^?,.]{2,40})"
+    }
+  ],
+  "awalan_turunan": [
+    "bot_",
+    "top_",
+    "filter_",
+    "rec_"
+  ],
+  "awalan_paradata": [
+    "ENTRY_",
+    "DEVICE_ID",
+    "USERNAME",
+    "GPS",
+    "LAT",
+    "LONG",
+    "VERSI"
+  ],
+  "kata_kunci_pii": [
+    "nama responden",
+    "nama lengkap",
+    "nik",
+    "alamat",
+    "no hp",
+    "no. hp",
+    "nomor hp",
+    "nomor telepon",
+    "no telepon",
+    "no. telp",
+    "nomor whatsapp",
+    "whatsapp",
+    "email",
+    "e-mail",
+    "akun instagram",
+    "akun facebook",
+    "koordinat lokasi"
+  ]
+}

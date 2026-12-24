@@ -1,0 +1,2 @@
+# Opsional: enkripsi database lokal (SQLCipher)
+sqlcipher3-wheels

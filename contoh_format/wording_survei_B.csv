@@ -1,0 +1,28 @@
+Kode Kolom,Bunyi Pertanyaan
+ID_RESP,Nomor kuesioner
+NAMA_RESP,Nama lengkap responden
+A_1,A_1. Jenis kelamin
+A_2,A_2. Berapa umur Anda sekarang?
+A_3,A_3. Pendidikan terakhir yang ditamatkan
+B_1,"B_1. Secara umum, seberapa puas Anda terhadap pelayanan pemerintah kota?"
+B_2,"B_2. Dibandingkan tahun lalu, bagaimana pelayanan publik di kota ini sekarang?"
+B_3,"B_3. Menurut Anda, bagaimana pelayanan publik di kota ini tahun depan dibandingkan sekarang?"
+C_1,C_1. Seberapa puas Anda dengan ketepatan waktu transportasi umum?
+C_2,C_2. Seberapa puas Anda dengan tarif transportasi umum?
+C_3,C_3. Seberapa puas Anda dengan kenyamanan transportasi umum?
+C_4,C_4. Seberapa puas Anda dengan keramahan petugas di puskesmas?
+C_5,C_5. Seberapa puas Anda dengan lama menunggu di puskesmas?
+C_6,C_6. Seberapa puas Anda dengan pengangkutan sampah di lingkungan Anda?
+C_7,C_7. Seberapa puas Anda dengan biaya air bersih per bulan?
+C_8,C_8. Seberapa puas Anda dengan kecepatan pengurusan KTP?
+D_1,D_1. Apakah Anda pernah menyampaikan keluhan kepada pemerintah kota dalam setahun terakhir?
+D_2,"D_2. Jika ya, apakah keluhan itu ditanggapi?"
+D_3_1,D_3. Dari mana saja Anda mendapat informasi tentang layanan kota? Jawaban 1
+D_3_2,D_3. Dari mana saja Anda mendapat informasi tentang layanan kota? Jawaban 2
+E_1,"E_1. Berikut ini akan saya bacakan beberapa pernyataan mengenai pelayanan pemerintah kota kepada warga dalam dua belas bulan terakhir. Untuk setiap pernyataan, mohon Ibu/Bapak sampaikan apakah sangat setuju, setuju, tidak setuju, atau sangat tidak setuju. Pernyataan: Pemerintah kota terbuka soal penggunaan anggaran."
+E_2,"E_2. Berikut ini akan saya bacakan beberapa pernyataan mengenai pelayanan pemerintah kota kepada warga dalam dua belas bulan terakhir. Untuk setiap pernyataan, mohon Ibu/Bapak sampaikan apakah sangat setuju, setuju, tidak setuju, atau sangat tidak setuju. Pernyataan: Pemerintah kota mendengarkan keluhan warga."
+F_1,F_1. Seberapa puas Anda terhadap layanan Klinik Sehati?
+F_2,F_2. Seberapa puas Anda terhadap layanan Aplikasi SiapWarga?
+F_3,F_3. Seberapa puas Anda terhadap layanan Bus Lintas Arunika?
+G_1,Apa saran Anda bagi pemerintah kota?
+BOBOT,Bobot sampel

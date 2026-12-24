@@ -1,0 +1,145 @@
+{
+ "jumlah_latih": 378,
+ "jumlah_uji": 90,
+ "tabel": {
+  "Kategori terbanyak": {
+   "silang": 0.106,
+   "uji": 0.111,
+   "f1_uji": 0.022
+  },
+  "Naive Bayes (kata)": {
+   "silang": 0.648,
+   "uji": 0.733,
+   "f1_uji": 0.732
+  },
+  "Regresi logistik (kata)": {
+   "silang": 0.698,
+   "uji": 0.733,
+   "f1_uji": 0.734
+  },
+  "Regresi logistik (kata + potongan huruf)": {
+   "silang": 0.701,
+   "uji": 0.8,
+   "f1_uji": 0.795
+  },
+  "Daftar kata kunci": {
+   "silang": 0.545,
+   "uji": 0.556,
+   "f1_uji": 0.605
+  }
+ },
+ "batas": 0.465,
+ "uji_yakin": 55,
+ "uji_yakin_benar": 48,
+ "uji_ragu_benar": 24,
+ "salah": [
+  [
+   "antriannya diatur dong biar ga numpuk",
+   "Waktu dan antrean",
+   "Tidak ada saran",
+   0.17
+  ],
+  [
+   "bisnya suka telat",
+   "Waktu dan antrean",
+   "Biaya",
+   0.21
+  ],
+  [
+   "sudah tiga minggu lapor belum ada tindakan",
+   "Waktu dan antrean",
+   "Tidak ada saran",
+   0.68
+  ],
+  [
+   "yang jaga pendaftaran suka marah marah",
+   "Sikap petugas",
+   "Informasi dan layanan digital",
+   0.29
+  ],
+  [
+   "kalau nanya dijawabnya ketus",
+   "Sikap petugas",
+   "Tidak ada saran",
+   0.29
+  ],
+  [
+   "pegawai datang siang pulang cepat",
+   "Sikap petugas",
+   "Waktu dan antrean",
+   0.71
+  ],
+  [
+   "jalan depan rumah bolong bolong",
+   "Fasilitas dan infrastruktur",
+   "Keamanan dan ketertiban",
+   0.38
+  ],
+  [
+   "puskesmasnya kekecilan",
+   "Fasilitas dan infrastruktur",
+   "Biaya",
+   0.24
+  ],
+  [
+   "haltenya ga ada atapnya",
+   "Fasilitas dan infrastruktur",
+   "Tidak ada saran",
+   0.53
+  ],
+  [
+   "air ledeng sering ga ngalir",
+   "Fasilitas dan infrastruktur",
+   "Sikap petugas",
+   0.37
+  ],
+  [
+   "fasilitas untuk penyandang disabilitas belum memadai",
+   "Fasilitas dan infrastruktur",
+   "Biaya",
+   0.53
+  ],
+  [
+   "aspal jalan kampung",
+   "Fasilitas dan infrastruktur",
+   "Keamanan dan ketertiban",
+   0.5
+  ],
+  [
+   "wc umum jorok",
+   "Kebersihan dan lingkungan",
+   "Fasilitas dan infrastruktur",
+   0.29
+  ],
+  [
+   "pasang cctv di gang",
+   "Keamanan dan ketertiban",
+   "Fasilitas dan infrastruktur",
+   0.6
+  ],
+  [
+   "saya ga tau cara daftarnya",
+   "Informasi dan layanan digital",
+   "Tidak ada saran",
+   0.51
+  ],
+  [
+   "call center ga pernah diangkat",
+   "Informasi dan layanan digital",
+   "Tidak ada saran",
+   0.27
+  ],
+  [
+   "sembako mahal",
+   "Ekonomi dan bantuan sosial",
+   "Biaya",
+   0.46
+  ],
+  [
+   "modal buat jualan",
+   "Ekonomi dan bantuan sosial",
+   "Informasi dan layanan digital",
+   0.26
+  ]
+ ]
+}

@@ -1,0 +1,171 @@
+{
+  "Kemiripan teks saja": {
+    "setel": {
+      "otomatis": 23,
+      "benar": 20,
+      "seharusnya": 37,
+      "review_benar": 11,
+      "presisi": 0.8695652173913043,
+      "cakupan": 0.5405405405405406,
+      "tertolong": 0.8378378378378378,
+      "salah": [
+        [
+          "Seberapa puas Saudara dengan keramahan petugas rumah sakit?",
+          "seberapa puas anda dengan keramahan petugas di puskesmas?",
+          0.828
+        ],
+        [
+          "Seberapa puas Saudara dengan kecepatan pengurusan kartu keluarga?",
+          "seberapa puas anda dengan kecepatan pengurusan ktp?",
+          0.845
+        ],
+        [
+          "Seberapa puas Anda dengan kenyamanan angkutan umum?",
+          "seberapa puas saudara dengan keamanan angkutan umum?",
+          0.932
+        ]
+      ]
+    },
+    "uji": {
+      "otomatis": 10,
+      "benar": 8,
+      "seharusnya": 15,
+      "review_benar": 5,
+      "presisi": 0.8,
+      "cakupan": 0.5333333333333333,
+      "tertolong": 0.8666666666666667,
+      "salah": [
+        [
+          "Seberapa puas Anda dengan kebersihan angkutan umum?",
+          "seberapa puas anda dengan kenyamanan angkutan umum?",
+          0.882
+        ],
+        [
+          "Seberapa puas Anda dengan kecepatan pengurusan izin usaha?",
+          "seberapa puas anda dengan kecepatan pengurusan ktp?",
+          0.881
+        ]
+      ]
+    }
+  },
+  "+ sinonim": {
+    "setel": {
+      "otomatis": 33,
+      "benar": 28,
+      "seharusnya": 37,
+      "review_benar": 6,
+      "presisi": 0.8484848484848485,
+      "cakupan": 0.7567567567567568,
+      "tertolong": 0.918918918918919,
+      "salah": [
+        [
+          "C_3. Seberapa puas Anda dengan kenyamanan transportasi umum?",
+          "seberapa puas ibu/bapak dengan keamanan di angkutan umum?",
+          0.951
+        ],
+        [
+          "Seberapa puas Saudara dengan keamanan angkutan umum?",
+          "seberapa puas anda dengan kenyamanan transportasi umum?",
+          0.98
+        ],
+        [
+          "Seberapa puas Saudara dengan keramahan petugas rumah sakit?",
+          "seberapa puas ibu/bapak dengan keramahan petugas puskesmas?",
+          0.891
+        ],
+        [
+          "Seberapa puas Saudara dengan kecepatan pengurusan kartu keluarga?",
+          "seberapa puas ibu/bapak dengan kecepatan pengurusan ktp?",
+          0.885
+        ],
+        [
+          "Seberapa puas Anda dengan waktu tunggu rumah sakit?",
+          "seberapa puas saudara dengan keramahan petugas rumah sakit?",
+          0.804
+        ]
+      ]
+    },
+    "uji": {
+      "otomatis": 12,
+      "benar": 9,
+      "seharusnya": 15,
+      "review_benar": 4,
+      "presisi": 0.75,
+      "cakupan": 0.6,
+      "tertolong": 0.8666666666666667,
+      "salah": [
+        [
+          "Seberapa puas Anda dengan kebersihan angkutan umum?",
+          "seberapa puas ibu/bapak dengan biaya angkutan umum?",
+          0.907
+        ],
+        [
+          "Seberapa puas Anda dengan kecepatan pengurusan izin usaha?",
+          "seberapa puas ibu/bapak dengan kecepatan pengurusan ktp?",
+          0.881
+        ],
+        [
+          "Seberapa puas Anda dengan keamanan di taman kota?",
+          "seberapa puas ibu/bapak dengan keamanan di angkutan umum?",
+          0.83
+        ]
+      ]
+    }
+  },
+  "+ pengaman topik": {
+    "setel": {
+      "otomatis": 21,
+      "benar": 21,
+      "seharusnya": 37,
+      "review_benar": 13,
+      "presisi": 1.0,
+      "cakupan": 0.5675675675675675,
+      "tertolong": 0.918918918918919,
+      "salah": []
+    },
+    "uji": {
+      "otomatis": 9,
+      "benar": 8,
+      "seharusnya": 15,
+      "review_benar": 6,
+      "presisi": 0.8888888888888888,
+      "cakupan": 0.5333333333333333,
+      "tertolong": 0.9333333333333333,
+      "salah": [
+        [
+          "Seberapa puas Anda dengan kebersihan angkutan umum?",
+          "seberapa puas anda dengan kenyamanan angkutan umum?",
+          0.882
+        ]
+      ]
+    }
+  },
+  "Lengkap": {
+    "setel": {
+      "otomatis": 29,
+      "benar": 29,
+      "seharusnya": 37,
+      "review_benar": 7,
+      "presisi": 1.0,
+      "cakupan": 0.7837837837837838,
+      "tertolong": 0.972972972972973,
+      "salah": []
+    },
+    "uji": {
+      "otomatis": 10,
+      "benar": 9,
+      "seharusnya": 15,
+      "review_benar": 5,
+      "presisi": 0.9,
+      "cakupan": 0.6,
+      "tertolong": 0.9333333333333333,
+      "salah": [
+        [
+          "Seberapa puas Anda dengan kebersihan angkutan umum?",
+          "seberapa puas ibu/bapak dengan biaya angkutan umum?",
+          0.907
+        ]
+      ]
+    }
+  }
+}

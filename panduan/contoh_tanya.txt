@@ -1,0 +1,170 @@
+Cara membaca buku ini | mulai baca dari mana; bab apa yang harus dibaca dulu; bukunya tebal, baca yang mana
+Apa kegunaan aplikasi ini | ini aplikasi apa; fungsi aplikasi; aplikasi ini untuk siapa; gunanya apa sih
+Apa yang tidak dilakukan aplikasi | apakah bisa bikin grafik; bisa hitung statistik tidak; apakah data disetujui otomatis; keterbatasan aplikasi
+Urutan kerja dari awal sampai selesai | alur kerjanya bagaimana; langkah pertama apa lalu apa; tahapan memakai aplikasi; habis upload terus apa
+Mencoba dengan contoh data | ada data latihan; mau tes dulu; demo datanya di mana; belum punya file, bisa coba?
+Menjalankan aplikasi di komputer sendiri | cara install; cara membuka aplikasi di laptop; perintah menjalankan streamlit; pasang di komputer kantor
+Data di demo publik | aman tidak upload data ke versi online; orang lain bisa lihat data saya di demo; data demo disimpan berapa lama
+Daftar halaman dan kegunaannya | menu apa saja; fungsi tiap halaman; isi sidebar
+Kebiasaan yang sama di semua halaman | kenapa harus ketik ulang nama; pesan hijau tidak mau hilang; tombol panah di kanan bawah
+Memantau atau membatalkan proses yang berjalan | stop proses; membatalkan upload yang sedang jalan; lihat progres; proses masih berjalan boleh pindah halaman?
+Peta tugas: saya ingin ..., buka di mana? | mau ngapain buka halaman mana; letak fitur; fitur ini ada di menu mana
+Peta tugas: survei dan unggahan | letak tombol daftar survei; di mana tempat upload; di mana hapus survei
+Peta tugas: meninjau tebakan | di mana tombol setujui; di mana undo; di mana export keputusan
+Peta tugas: variabel, jawaban, dan lainnya | di mana ganti nama variabel; di mana tarik jawaban; di mana gabung variabel
+Satu hal, banyak sebutan | sinonim istilah; kode standar sama dengan variabel standar?; approve itu apa bahasa indonesianya; sebutan lain
+Membaca halaman Beranda | penjelasan halaman beranda; tombol lanjutkan tinjau; isi halaman depan; mulai lagi dari pekerjaan terakhir
+Arti angka ringkasan di Beranda | total variabel unik; total kolom asli tercatat; menunggu direview artinya; angka angka di beranda
+Membaca kartu progres survei | persen selesai survei; belum diproses di kartu; bilah progres survei
+Angka di Beranda berbeda dengan di Review | beranda bilang masih ada tapi review habis; jumlah menunggu tidak cocok; sisa baris tidak ketemu
+Format berkas yang diterima | file apa saja yang bisa diupload; bisa sav; csv susunannya gimana; format excel; ukuran maksimal file
+Mendaftarkan survei baru | tambah survei; bikin survei; input survei baru; nama survei harus unik
+Mengunggah dan memproses berkas | cara upload; cara proses file; langkah mengunggah berkas survei; kode singkat survei diisi apa
+Apa yang terjadi saat berkas diproses | sistem ngapain waktu proses; tahap pemrosesan; apakah langsung masuk database
+Nama yang diabaikan saat dibandingkan | nama daerah harus diisi apa; lupa isi nama kota; kata yang dibuang; nama instansi mempengaruhi skor
+Berkas wording untuk label yang terpotong | file wording itu apa; format file wording; batas 256 karakter; label panjang kepotong saat upload
+Membaca hasil proses | arti match ke existing; arti kandidat baru setelah upload; lima angka hasil proses; kenapa semua jadi kandidat baru
+Mengunggah ulang survei yang sudah pernah diproses | upload dua kali; proses ulang file revisi; keputusan lama aman kalau upload lagi
+Jumlah kolom di hasil tidak sama dengan jumlah di berkas | kolom hilang setelah diproses; jumlah baris antrian beda dengan file; kolom saya ada 100 masuknya 80
+Salah mengunggah berkas | file ketuker; upload file yang keliru; mau ganti file yang sudah diproses
+Berkas gagal dibaca atau tombol Proses tidak bisa ditekan | file error waktu diupload; tombol proses abu abu; berkas tidak terbaca; file xls tidak bisa
+Mengenal enam mode di halaman ini | mode di review pencocokan; beda mode review; tab di atas halaman review
+Memilih survei dan menyaring baris | filter di review; ganti survei aktif; cara menyaring status; pindah survei
+Arti tiap status | match_ke_existing; review_set artinya; pii_terdeteksi; review_duplikat maksudnya; status itu apa saja
+Arti skor dan batas 0,8 serta 0,5 | arti skor; skor 0,6 bagus tidak; ambang batas skor; skor berapa yang dianggap cocok
+Meninjau kolom satu per satu | cara review; cara menyetujui kolom; cara memutuskan kandidat; tombol pilih; lihat pertanyaan sebelum dan sesudahnya
+Bila tidak ada kandidat yang cocok | lima kandidat salah semua; bikin variabel baru; simpan sebagai variabel baru; tidak ada pasangan yang pas
+Mencari variabel dengan kata kunci sendiri | variabel yang benar tidak muncul di daftar; pencarian langsung; cari kode standar
+Mengganti nama variabel dari halaman Review | nama kandidat kurang bagus; ganti nama tanpa memilih; rename waktu review
+Kolom anak yang terkunci | tombol pilih mati karena induk; kolom lainnya sebutkan; pertanyaan jika ya; apa itu induk dan anak; munculkan induk
+Pertanyaan berjawaban ganda (SET) | jawaban lebih dari satu; pilihan ganda banyak jawaban; kolom q19_1 q19_2; setujui otomatis aturan posisi; set itu apa
+Kolom yang terdeteksi data pribadi (PII) | nomor hp responden; pii itu apa; kolom nama harus dibuang?; salah deteksi data pribadi; ini bukan pii
+Kolom duplikat dalam satu survei | pertanyaan dobel; dua kolom sama; kolom kembar dalam satu file
+Menyetujui banyak kolom sekaligus | acc semua; setujui massal; centang semua; biar cepat setujuinya
+Arti tanda BERISIKO | berisiko itu apa; kenapa tidak tercentang otomatis; label mendekati 256
+Membatalkan keputusan yang salah | undo; salah pilih; batalkan semua keputusan; terlanjur setuju mau dibatalkan; ralat keputusan
+Mengembalikan kolom yang terhapus atau terlewat | pulihkan kolom; kolom yang dilewati di mana; terlanjur hapus kolom; balikin kolom yang dihapus
+Kenapa dua pertanyaan yang mirip tidak dicocokkan | padahal kalimatnya mirip kok beda; skor nol padahal mirip; diblokir pengaman topik
+Memeriksa kolom yang disisihkan ke Evaluasi Entitas | mode cek evaluasi entitas; keliru masuk entitas; ini keliru masuk sini
+Mengelola antrian dan menandai survei selesai | tandai selesai; hapus antrian; buang perubahan; kelola antrian; survei sudah kelar ditandai di mana
+Proses ulang antrian (Re-scan) | rescan; re-scan itu apa; hitung ulang skor; habis menyetujui survei lain perlu apa; setelah aturan diganti
+Mengunduh daftar keputusan ke Excel | export hasil review; download keputusan; laporan pencocokan ke excel
+Kegunaan halaman Evaluasi Entitas | evaluasi entitas itu apa; kapan pakai evaluasi entitas; entitas maksudnya apa
+Pertanyaan apa saja yang masuk ke sini | contoh pertanyaan entitas; pertanyaan tentang tokoh; pertanyaan kepuasan merek masuk mana; jenis kepuasan pernah pakai rekomendasi
+Membaca angka di bagian atas | angka lintas survei; angka ganda satu survei tidak dikenali; ringkasan evaluasi entitas
+Menggabungkan entitas yang sama dari beberapa survei | gabung jadi satu variabel; satukan klinik yang sama; gabung semua yang tercentang
+Gabung atau pisah entitas | nama sama provinsi beda; digabung atau dipisah; kapan harus pisah per survei
+Menyetujui entitas yang hanya ada di satu survei | kandidat lokal; setujui sekaligus kandidat lokal; entitas cuma ada di satu survei
+Entitas ganda dalam satu survei | akhiran _ulang; entitas ditanyakan dua kali; duplikat entitas
+Entitas yang gagal diekstrak | gagal diekstrak; nama entitas tidak terbaca; kembalikan ke review
+Membatalkan keputusan entitas | undo gabung entitas; salah gabung klinik; batal setuju entitas
+Kegunaan halaman Decode Data | decode itu apa; fungsi decode data; tarik data maksudnya
+Kapan jawaban bisa ditarik | harus selesai semua dulu baru decode?; boleh tarik data sebagian; syarat menarik jawaban
+Menarik jawaban responden | cara decode; cara tarik data; ambil jawaban dari file; tombol tarik semua jawaban
+Membaca hasil penarikan | kosong dilewati; belum tertarik; hasil decode artinya; nomor kuesioner tidak bersih; kolom tidak ditemukan di file ini
+Bagaimana angka diterjemahkan menjadi teks | hasilnya angka terus; value label; kode 1 2 3 jadi puas; kenapa tidak jadi tulisan
+Menarik ulang jawaban | tarik lagi; habis ganti nama data belum berubah; perlu tarik ulang kapan; data dobel kalau tarik lagi?
+Melihat dan menyaring data gabungan | lihat hasil gabungan; download csv; unduh excel jawaban; filter tahun provinsi; tabel cuma 5000 baris
+Bentuk memanjang atau lebar | long atau wide; satu baris satu responden; format untuk spss; bentuk tabel; kenapa ada none
+Skala jawaban yang berbeda antar survei | info skala; pilihan jawabannya beda; jenis 1 jenis 2; likert empat dan lima
+Menghapus jawaban yang salah tarik | hapus data jawaban; zona berbahaya decode; terlanjur decode file salah
+Kegunaan halaman Saran tertulis | saran tertulis itu apa; analisis jawaban terbuka; machine learning untuk apa; mengolah komentar responden
+Mengelompokkan saran responden | cara klasifikasi saran; kategorikan keluhan warga; mengolah pertanyaan terbuka; pertanyaan terbuka kosong
+Membaca hasil pengelompokan saran | grafik kategori saran; persentase kategori per survei; satu saran dua topik
+Memperbaiki kategori yang keliru | koreksi kategori; latih ulang model; tebakan kategori salah; kata penentu; perlu diperiksa
+Memakai kategori sendiri | bikin kategori sendiri; contoh berlabel; data latih sendiri; kategori untuk bidang lain
+Seberapa tepat pengelompokan saran | akurasi klasifikasi saran; modelnya bisa dipercaya?; persen benar kategori saran
+Mode yang tersedia di Kelola variabel | fungsi kelola variabel; mode kelola variabel; menu kelola variabel
+Melihat variabel di semua survei | matriks silang; variabel ada di survei apa saja; tabel variabel dan survei; posisinya jauh beda
+Mengganti nama satu variabel | rename variabel; ubah nama kode standar; ganti nama variabel standar; simpan nama baru
+Mengganti nama banyak variabel lewat Excel | rename massal; ganti banyak nama; excel rename; import nama baru
+Aturan menamai variabel | nama variabel yang baik; gaya penulisan nama; pakai huruf besar garis bawah
+Mengunduh daftar variabel tanpa data pribadi | export variabel; daftar variabel untuk dibagikan; kecualikan pii
+Variabel yang diisi dua kolom dari survei yang sama | cek duplikat dalam 1 file; satu variabel dua kolom; variabel terisi ganda
+Menghapus variabel yang tidak dipakai | variabel kosong; hapus variabel; variabel nol alias
+Menggabungkan dua variabel yang ternyata sama | merge variabel; gabung 2 variabel; dua nama untuk pertanyaan yang sama; satukan variabel
+Memisahkan kolom yang salah gabung | split; pisahkan alias; keluarkan kolom dari variabel; beda topik dalam satu variabel
+Mencari dan membuka pengaturan survei | cari survei di kelola survei; status berlangsung; selesai_tahap_1
+Melengkapi wording survei yang sudah diproses | tambah wording belakangan; upload wording setelah proses; lengkapi teks pertanyaan
+Menambal label kolom yang sudah disetujui | tambal label; perbaiki label yang sudah selesai; cek dulu preview
+Mengubah nama, waktu, atau wilayah survei | edit survei; ganti nama survei; isi provinsi; ubah bulan survei; tahun survei keliru
+Menghapus survei | hapus survei permanen; buang survei; survei dobel mau dihapus
+Menjalankan pemeriksaan data | cara cek data; jalankan semua pemeriksaan; validasi data
+Arti tiap pemeriksaan dan cara memperbaikinya | pemeriksaan merah; topik bentrok; alias ganda; hasil pemeriksaan bermasalah; apa saja yang dicek
+Mengganti aturan pencocokan | pilih aturan; aturan opini publik; ubah aturan; setelan aturan
+Membuat aturan sendiri | bikin aturan json; upload aturan; aturan untuk bidang saya
+Isi berkas aturan | format json aturan; topik sinonim pola entitas; ubah ambang skor; kata kunci pii diatur di mana
+Mode terang dan gelap | tema gelap; ganti tampilan; tampilannya terlalu terang; ubah tema
+Bertanya ke asisten | cara pakai asisten; asisten bisa jawab apa; cara nanya yang benar
+Asisten dengan atau tanpa model AI | perlu ai tidak; pilihan cara menjawab; beda tanpa ai dan pakai model
+Menyambungkan asisten ke Ollama atau LM Studio | ollama; lm studio; alamat server; cek koneksi model; pakai llm lokal
+Memakai berkas model GGUF | gguf; upload model; llama cpp; model offline
+Apa yang dikirim ke model AI | privasi ai; apakah data survei dibaca ai; apa yang dikirim ke chatgpt; kunci api aman?
+Memperbarui buku panduan | ubah isi panduan; bikin ulang pdf; ganti naskah panduan
+Langkah 1: mengenali jenis kolom | jenis kolom; paradata; kolom apa yang tidak masuk antrian; cara mendeteksi pii
+Langkah 2: membersihkan kalimat | sapaan ibu bapak dibuang; sinonim disamakan; kode di depan pertanyaan
+Langkah 3: memeriksa topik | pengaman topik; kelompok topik aspek layanan; deteksi topik
+Langkah 4: menghitung kemiripan | rumus skor; cara menghitung kemiripan; algoritma pencocokan; sequencematcher; metode berbeda
+Langkah 5: menentukan status | dari skor jadi status; batas match review kandidat
+Kasus yang ditangani khusus | kolom ln; akhiran lainnya; pertanyaan lanjutan; aturan khusus
+Mencoba dua kalimat sendiri | tes dua pertanyaan; bandingkan dua kalimat; coba mesinnya
+Seberapa akurat tebakannya | akurasi pencocokan; presisi cakupan; persentase benar; bisa dipercaya tidak tebakannya
+Kesalahan yang masih bisa terjadi | kelemahan sistem; kapan tebakan salah; kekurangan mesin
+Di mana data disimpan | lokasi database; folder data_lokal; file tersimpan di mana; database_survei.db
+Mengunci database dengan sandi | password database; enkripsi; db_key.txt; sqlcipher; kunci hilang
+Mencadangkan data | backup; salin database; restore data; pindah ke laptop lain
+Tindakan yang bisa dan tidak bisa dibatalkan | mana yang permanen; tindakan berbahaya; bisa di undo tidak
+Data pribadi responden | perlindungan data pribadi; privasi responden; nomor telepon ikut terunduh?
+Sebelum membagikan data ke luar tim | mau kirim data ke klien; data aman dibagikan; cek sebelum share
+Langkah pertama bila ada yang tidak beres | error harus gimana; ada masalah; aplikasi aneh
+Tombol tidak bisa ditekan | tombol mati; tombol abu abu; tombol disable; tidak bisa klik
+Tombol tidak muncul | tombolnya tidak ada; tombol hilang; tidak ada tombol tandai selesai
+Kolom tidak muncul di Review Pencocokan | kolom hilang di review; pertanyaan tidak ada di antrian; baris tidak kelihatan
+Label pertanyaan terpotong | kalimat berhenti di tengah; teks pertanyaan tidak lengkap; label kepotong gimana benerinnya
+Kolom telanjur disetujui ke variabel yang salah | salah memasangkan kolom; keliru setujui ke variabel lain; kolom nyasar
+Variabel salah digabung atau salah dipisah | batalkan gabung variabel; salah merge; kebalikan gabung; terlanjur digabung
+Jawaban yang ditarik lebih sedikit dari perkiraan | data yang ketarik kurang; variabel tidak ikut tertarik; responden kurang
+Kolom biasa dianggap SET, atau sebaliknya | salah deteksi set; bukan set; pilihan ganda tidak terdeteksi
+Proses tidak kunjung selesai | macet; loading terus; progres berhenti; hang
+Asisten tidak menemukan jawaban | asisten salah jawab; jawaban asisten tidak nyambung; server tidak dapat dihubungi; model gagal menjawab
+Aplikasi tidak mau terbuka | module not found; streamlit tidak dikenali; pip gagal; halaman putih; port sudah dipakai; error waktu dijalankan
+Data hilang setelah halaman dimuat ulang | refresh data hilang; kok kosong lagi; data demo lenyap
+Arti warna kotak pesan | kotak merah; kotak kuning; warna notifikasi; pesan biru
+Pesan proses di latar belakang | dibatalkan di tengah jalan; aman pindah halaman; pesan gagal di samping
+Pesan di Upload & proses | pesan nama survei sudah dipakai; belum cocok persis; kode singkat tidak boleh spasi
+Pesan di Review Pencocokan | pesan kode ini sudah punya kolom; kehilangan kalimat induk; keluarga set ditemukan
+Pesan di Evaluasi Entitas | provinsi beda; variabel sudah ada akan menempel; urutan aslinya tidak ditemukan
+Pesan di Decode Data | file ini sepertinya file survei lain; lebih dari 1 jenis skala; belum ada kolom yang dapat nama
+Pesan di Kelola variabel dan Kelola survei | nama sudah dipakai variabel lain; keduanya punya kolom dari survei yang sama; tidak ada perubahan terdeteksi
+Kasus 1: survei baru dari unggahan sampai jadi data | contoh lengkap dari awal; tutorial; praktik langkah demi langkah
+Kasus 2: skor tinggi, tetapi pertanyaannya berbeda | skor tinggi tapi salah; disarankan biaya padahal kebersihan
+Kasus 3: skor rendah, tetapi pertanyaannya sama | skor rendah padahal sama; review tapi maksudnya sama
+Kasus 4: dua kolom tampak sama persis | contoh menangani duplikat; dua kolom label identik
+Kasus 5: klinik bernama sama di dua kota | contoh klinik melati; nama tempat sama beda kota
+Kasus 6: berkas yang diunggah ternyata milik survei lain | contoh salah file; tanda tanda salah berkas
+Kasus 7: membandingkan hasil dua survei | bandingkan 2023 dan 2024; tren antar tahun; perbandingan survei
+Kasus 8: memakai aplikasi untuk bidang lain | survei merek; survei pasar; pakai untuk riset produk; bukan layanan publik
+Tanya jawab: memulai dan mengunggah | butuh internet; dipakai bareng bareng; survei mana diproses dulu; file asli berubah?
+Tanya jawab: meninjau | beda lewati dan hapus; langsung setujui skor 1; ragu harus apa; nama peninjau tidak tercatat
+Tanya jawab: variabel dan data | bobot sampel ikut; buka di spss; survei terhapus bisa balik
+Tanya jawab: keamanan dan asisten | siapa yang bisa lihat data; pencocokan pakai ai?; kenapa jawabannya potongan halaman
+Pegangan memutuskan kolom | pedoman setuju atau tidak; kapan digabung kapan tidak; aturan memutuskan
+Langkah memutuskan satu kolom | urutan berpikir waktu review; checklist satu kolom
+Daftar periksa sebelum mengunggah | persiapan sebelum upload; yang harus disiapkan
+Daftar periksa sebelum menandai survei selesai | checklist sebelum selesai; pastikan apa sebelum tandai selesai
+Daftar periksa sebelum memakai data gabungan | cek sebelum analisis; pastikan data siap dianalisis
+Rutinitas bila banyak survei | kerja harian; jadwal kerja; survei banyak mulai dari mana
+Membagi pekerjaan dalam tim | pembagian tugas; kerja tim; serah terima
+Istilah penting | alias artinya; master artinya; label artinya; wording artinya; antrian artinya; definisi istilah; kamus
+Status dan keputusan pada tiap baris antrian | belum lewati selesai dihapus; beda status dan keputusan
+Akhiran nama variabel | _lainnya; _lanjutan; _set_2; akhiran s2 artinya
+Isi database | tabel database; skema database; struktur tabel; buka pakai sqlite
+Susunan folder aplikasi | struktur folder; isi folder app_lib; file app.py
+Tombol dan isian di Beranda | fungsi tombol di beranda
+Tombol dan isian di Upload & proses | fungsi isian di upload; kolom isian upload
+Tombol di Review baris baru | fungsi tombol lewati dulu; fungsi tombol kecualikan; daftar tombol review
+Tombol di mode Review lainnya | fungsi tombol buang perubahan; tombol pulihkan
+Tombol di Evaluasi Entitas dan Decode Data | fungsi tombol gabung dan pisah; tombol siapkan file excel
+Tombol di Kelola variabel | fungsi tombol simpan posisi; daftar tombol kelola variabel
+Tombol di Kelola survei, Setelan, dan Asisten | fungsi tombol tambal; tombol mulai percakapan baru
+Tombol di Saran tertulis | fungsi tombol latih ulang; tombol unduh contoh bawaan

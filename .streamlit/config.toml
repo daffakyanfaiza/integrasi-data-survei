@@ -1,0 +1,13 @@
+[server]
+maxUploadSize = 200
+
+[browser]
+gatherUsageStats = false
+
+[theme.light]
+primaryColor = "#0E7C86"
+
+[theme.dark]
+primaryColor = "#4FC3CE"
+backgroundColor = "#14181A"
+secondaryBackgroundColor = "#1E2528"
