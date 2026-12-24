@@ -421,6 +421,14 @@ def inject_custom_css():
         background: var(--app-accent-gradient) !important;
     }}
 
+    /* ===== Label angka boleh dua baris, supaya tidak terpotong di layar sedang ===== */
+    [data-testid="stMetricLabel"], [data-testid="stMetricLabel"] * {{
+        white-space: normal !important;
+        overflow: visible !important;
+        text-overflow: clip !important;
+        line-height: 1.3 !important;
+    }}
+
     /* ===== Tab aktif, dikasih pil bergradasi (sama seperti segmented
        control), bukan hanya garis bawah polos. Selector dicocokkan ke
        markup asli Streamlit (data-testid="stTab", role="tablist"),

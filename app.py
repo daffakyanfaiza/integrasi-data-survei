@@ -16,7 +16,8 @@ if konteks.mode_demo():
     konteks.atur_dir_data(st.session_state["_dir_demo"])
 
 inject_custom_css()
-st.logo(os.path.join(konteks.ROOT, "docs", "logo.svg"), size="large")
+st.logo(os.path.join(konteks.ROOT, "docs", "logo.svg"), size="large",
+        icon_image=os.path.join(konteks.ROOT, "docs", "logo_ikon.svg"))  # tanpa tulisan, tampil saat menu tertutup
 
 halaman = {
     "": [

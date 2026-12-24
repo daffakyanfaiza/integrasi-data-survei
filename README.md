@@ -2,6 +2,8 @@
 
 Menyatukan banyak survei yang menanyakan hal sama dengan cara berbeda.
 
+**[Coba aplikasinya](https://integrasi-data-survei-pehkkmi4xrfmqbrwlfpw2y.streamlit.app/)** (tekan **Muat contoh data** di Beranda) · [Buku panduan (PDF)](panduan/Panduan.pdf)
+
 ![Beranda](docs/beranda.png)
 
 ## Masalahnya

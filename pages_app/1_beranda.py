@@ -40,7 +40,7 @@ if total_belum > 0:
 
 
 riwayat_kesehatan = ambil_riwayat_kesehatan_terakhir()
-kol_riw1, kol_riw2 = st.columns([5, 1.4])
+kol_riw1, kol_riw2 = st.columns([5, 2])
 if riwayat_kesehatan is None:
     kol_riw1.caption("Pemeriksaan Data belum pernah dijalankan.")
 else:
