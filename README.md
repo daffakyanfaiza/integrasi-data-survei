@@ -30,7 +30,15 @@ Akibatnya:
 
 Proyek ini berawal dari magang saya. Data surveinya tersebar di banyak berkas, dengan kode kolom dan kalimat pertanyaan yang berbeda-beda. Setiap kali ingin menganalisis beberapa survei sekaligus, kolomnya harus dicocokkan dulu satu per satu.
 
-Saya membuat sistem ini sendiri untuk mengumpulkan semuanya ke satu database. Hasilnya, penggabungan data yang secara manual rata-rata memakan waktu sekitar 143 menit menjadi sekitar 27 menit, atau **sekitar 81% lebih singkat**. Angka ini berasal dari pemakaian versi awalnya saat magang, bukan dari data demo di repo ini.
+Saya membuat sistem ini sendiri untuk mengumpulkan semuanya ke satu database. Saat magang, saya membandingkan waktunya dengan cara manual pada dua berkas survei:
+
+| Berkas | Manual | Dengan sistem | Lebih singkat |
+|---|---|---|---|
+| Pertama | 135 menit | 24 menit | 82% |
+| Kedua | 151 menit | 30 menit | 80% |
+| **Rata-rata** | **143 menit** | **27 menit** | **81%** |
+
+Ini baru dua kali uji, dengan versi awal sistemnya. Berkas kedua lebih lama pada kedua cara, karena data pembandingnya sudah lebih banyak.
 
 Versi di repo ini disusun ulang sebagai portofolio, dengan izin tempat magang. Yang berubah dari versi awalnya:
 
