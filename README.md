@@ -22,13 +22,15 @@ Satu pertanyaan bisa ditulis berbeda di tiap survei:
 
 Akibatnya:
 
-- **Data lama menganggur.** Datanya ada, tetapi tidak bisa dibandingkan antar tahun atau antar kota.
+- **Analisis antar survei merepotkan.** Tiap survei ada di berkas sendiri, jadi tidak bisa langsung dibandingkan antar tahun atau antar kota.
 - **Mencocokkannya melelahkan.** Satu survei bisa punya ratusan kolom, dan semuanya harus dibaca satu per satu.
 - **Kemiripan teks saja menjebak.** "Biaya angkutan umum" dan "keamanan angkutan umum" hampir kembar hurufnya, padahal pertanyaannya berbeda. Salah gabung merusak data tanpa terlihat.
 
 ## Asal-usul
 
-Proyek ini berawal dari magang saya. Di sana ada banyak data survei lama yang jarang dipakai lagi, karena kode dan kalimat pertanyaannya tidak seragam. Saya membuat sistem untuk mengumpulkannya ke satu database, supaya datanya bisa dipakai kembali.
+Proyek ini berawal dari magang saya. Data surveinya tersebar di banyak berkas, dengan kode kolom dan kalimat pertanyaan yang berbeda-beda. Setiap kali ingin menganalisis beberapa survei sekaligus, kolomnya harus dicocokkan dulu satu per satu.
+
+Saya membuat sistem ini sendiri untuk mengumpulkan semuanya ke satu database. Hasilnya, penggabungan data yang secara manual rata-rata memakan waktu sekitar 143 menit menjadi sekitar 27 menit, atau **sekitar 81% lebih singkat**. Angka ini berasal dari pemakaian versi awalnya saat magang, bukan dari data demo di repo ini.
 
 Versi di repo ini disusun ulang sebagai portofolio, dengan izin tempat magang. Yang berubah dari versi awalnya:
 
