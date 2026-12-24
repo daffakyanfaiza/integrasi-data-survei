@@ -14,7 +14,7 @@ import os
 import re
 from difflib import SequenceMatcher
 
-import aturan_pencocokan
+from inti import aturan_pencocokan
 
 POLA_KODE_BOBOT = re.compile(r'^(bobot|weight)', re.I)
 KATA_TANDA_PERTANYAAN = ("apakah", "dalam", "seandainya", "bagaimana", "jika", "menurut", "siapa", "berapa", "seberapa")
@@ -201,7 +201,7 @@ def skor_kemiripan_kata_tanpa_urutan(bersih1, bersih2):
 
 
 def bangun_tag_section(rows_biasa):
-    """Section (huruf depan kode) yang memuat topik penentu, mis. section yang membahas satu jabatan."""
+    """Section (huruf depan kode) yang memuat topik penentu, mis. section yang membahas satu produk."""
     a = aturan_pencocokan.aktif()
     hasil = {}
     for r in sorted(rows_biasa, key=lambda r: r[0]):

@@ -12,7 +12,7 @@ from app_lib.ui_theme import (
 from app_lib.backend_variabel import simpan_keputusan, setujui_bulk_evaluasi_entitas_lokal, kembalikan_entitas_ke_review_banyak
 from app_lib.db_helpers import label_survei_lengkap
 from app_lib.mesin_entitas import kelompokkan_baris_entitas
-import algoritma_pencocokan_variabel as cw
+from inti import algoritma_pencocokan_variabel as cw
 
 inject_custom_css()
 header_dengan_logo("Evaluasi Entitas")
@@ -20,7 +20,7 @@ header_dengan_logo("Evaluasi Entitas")
 st.caption(
     "Tinjau baris evaluasi entitas yang belum diputuskan dari seluruh survei, agar entitas yang sama "
     "dapat digabung menjadi satu variabel.",
-    help="Mencakup pertanyaan seperti pernah memakai, kepuasan, alasan, dan sifat, untuk layanan, merek, produk, atau tokoh.",
+    help="Mencakup pertanyaan seperti pernah memakai, kepuasan, alasan, dan sifat, untuk layanan, merek, produk, atau instansi.",
 )
 
 _kunci_job_kembali = "evaluasi_entitas_kembalikan_ke_review"

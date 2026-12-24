@@ -8,7 +8,7 @@ Kalimatnya hampir kembar, sehingga pencocokan teks biasa akan mencampurnya. Hala
 Kolom seperti ini hanya bisa disetujui di sini, dan tidak ikut tertarik di **Decode Data** sebelum disetujui.
 
 ## Pertanyaan apa saja yang masuk ke sini
-Entitas bisa berupa layanan, merek, produk, instansi, atau tokoh. Dengan aturan bawaan untuk layanan publik, yang dikenali adalah:
+Entitas bisa berupa layanan, merek, produk, atau instansi. Dengan aturan bawaan untuk layanan publik, yang dikenali adalah:
 
 | Jenis | Contoh pertanyaan |
 |---|---|

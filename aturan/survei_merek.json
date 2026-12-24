@@ -1,0 +1,102 @@
+{
+  "nama": "Survei merek",
+  "deskripsi": "Survei kepuasan dan kesadaran merek minuman kemasan. Contoh bahwa mesin yang sama bisa dipakai di bidang lain.",
+  "ambang_cocok": 0.8,
+  "ambang_review": 0.5,
+  "topik": {
+    "produk": {
+      "KOPI": "\\bkopi\\b",
+      "TEH": "\\bteh\\b",
+      "SUSU": "\\bsusu\\b",
+      "AIR_MINERAL": "\\bair mineral\\b",
+      "JUS": "\\bjus\\b"
+    },
+    "aspek": {
+      "HARGA": "\\b(harga|murah|mahal)\\b",
+      "RASA": "\\b(rasa|manis|pahit)\\b",
+      "KEMASAN": "\\b(kemasan|botol|bungkus)\\b",
+      "KETERSEDIAAN": "\\b(ketersediaan|mudah (ditemukan|didapat))\\b"
+    },
+    "periode": {
+      "SEBULAN": "\\bsebulan terakhir\\b",
+      "SETAHUN": "\\bsetahun terakhir\\b"
+    },
+    "tempat": {
+      "WARUNG": "\\bwarung\\b",
+      "MINIMARKET": "\\bminimarket\\b",
+      "DARING": "\\b(daring|online)\\b"
+    }
+  },
+  "sinonim": [
+    [
+      "\\b(ibu\\s*/\\s*bapak|bapak\\s*/\\s*ibu|ibu|bapak|saudara|anda|kamu)\\b",
+      "anda"
+    ],
+    [
+      "\\b(membeli|beli)\\b",
+      "beli"
+    ],
+    [
+      "\\b(brand|merk)\\b",
+      "merek"
+    ]
+  ],
+  "kelompok_ikut_nama": [
+    "produk"
+  ],
+  "kelompok_penentu_section": [
+    "produk"
+  ],
+  "evaluasi_entitas": [
+    {
+      "jenis": "PERNAH_BELI",
+      "pola": "\\bpernah (?:membeli|beli) (?:produk )?(?P<entitas>(?-i:[A-Z])[^?,]{1,58}?)\\s*\\??$"
+    },
+    {
+      "jenis": "REKOMENDASI",
+      "pola": "\\bmerekomendasikan (?P<entitas>(?-i:[A-Z])[^?,]{1,58}?)(?:\\s+(?:kepada|ke)\\b.*)?\\s*\\??$"
+    },
+    {
+      "jenis": "KEPUASAN",
+      "pola": "\\bpuas\\b.*\\b(?:dengan|terhadap) (?:produk )?(?P<entitas>(?-i:[A-Z])[^?,]{1,58}?)\\s*\\??$"
+    },
+    {
+      "jenis": "TAHU",
+      "pola": "\\b(?:tahu|kenal|mendengar)\\b(?:.*\\bmerek)? (?P<entitas>(?-i:[A-Z])[^?,]{1,58}?)\\s*\\??$"
+    }
+  ],
+  "awalan_turunan": [
+    "bot_",
+    "top_",
+    "filter_",
+    "rec_"
+  ],
+  "awalan_paradata": [
+    "ENTRY_",
+    "DEVICE_ID",
+    "USERNAME",
+    "GPS",
+    "LAT",
+    "LONG",
+    "VERSI"
+  ],
+  "kata_kunci_pii": [
+    "nama responden",
+    "nama lengkap",
+    "nik",
+    "alamat",
+    "no hp",
+    "no. hp",
+    "nomor hp",
+    "nomor telepon",
+    "no telepon",
+    "no. telp",
+    "nomor whatsapp",
+    "whatsapp",
+    "email",
+    "e-mail",
+    "akun instagram",
+    "akun facebook",
+    "koordinat lokasi"
+  ]
+}

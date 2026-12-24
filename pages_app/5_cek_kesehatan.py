@@ -7,7 +7,7 @@ import streamlit as st
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from app_lib.db_helpers import jalankan_query, simpan_riwayat_kesehatan, ambil_riwayat_kesehatan_terakhir
 from app_lib.ui_theme import inject_custom_css, header_dengan_logo, checkbox_persisten, jump_ke_atas_bawah, jump_ke_atas_bawah_penutup
-import algoritma_pencocokan_variabel as cw
+from inti import algoritma_pencocokan_variabel as cw
 
 inject_custom_css()
 header_dengan_logo("Pemeriksaan data", "Jalankan semua pemeriksaan otomatis sekaligus")

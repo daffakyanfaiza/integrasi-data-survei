@@ -43,7 +43,7 @@ Tanda `>` berarti masuk lebih dalam: halaman, lalu mode atau tab, lalu bagiannya
 |---|---|
 | Memasukkan survei baru | Upload & proses |
 | Memutuskan tebakan sistem | Review Pencocokan |
-| Mengurus pertanyaan tentang layanan, merek, atau tokoh | Evaluasi Entitas |
+| Mengurus pertanyaan tentang layanan, merek, atau instansi | Evaluasi Entitas |
 | Mengambil jawaban responden | Decode Data |
 | Mengelompokkan saran atau keluhan responden | Saran tertulis |
 | Merapikan nama variabel | Kelola variabel |
@@ -108,7 +108,7 @@ Tanda `>` berarti masuk lebih dalam: halaman, lalu mode atau tab, lalu bagiannya
 | Pisahkan alias | split, keluarkan kolom |
 | Decode, Tarik Data | ambil jawaban, terjemahkan jawaban |
 | Wording | teks pertanyaan lengkap, kalimat kuesioner |
-| Entitas | layanan, merek, brand, produk, tokoh, instansi |
+| Entitas | layanan, merek, brand, produk, instansi |
 | Saran tertulis | jawaban terbuka, komentar, keluhan, open-ended |
 | SET | pilihan ganda banyak jawaban, multi-jawaban |
 | PII | data pribadi, identitas responden |

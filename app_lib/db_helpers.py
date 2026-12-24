@@ -1,7 +1,7 @@
 """Pembantu query dan pencarian yang dipakai semua halaman."""
 import re
 
-import db_koneksi
+from inti import db_koneksi
 
 
 def jalankan_query(sql, params=()):

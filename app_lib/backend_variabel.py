@@ -8,10 +8,10 @@ FOLDER_APP = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 if FOLDER_APP not in sys.path:
     sys.path.insert(0, FOLDER_APP)
 
-import algoritma_pencocokan_variabel as cw
-import aturan_pencocokan
-import cocokkan_survei_ke_master as pencocokan
-import db_koneksi
+from inti import algoritma_pencocokan_variabel as cw
+from inti import aturan_pencocokan
+from inti import cocokkan_survei_ke_master as pencocokan
+from inti import db_koneksi
 from app_lib.db_helpers import jalankan_query, jalankan_perintah, cari_anak_lainnya, cocok_pencarian
 from app_lib.ui_theme import DibatalkanJob
 from app_lib.wording import muat_wording

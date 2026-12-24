@@ -1,18 +1,17 @@
 """Uji inti mesin pencocokan dan alur penyimpanan."""
-import dataclasses
 import glob
 import os
 import re
 
 import pytest
 
-import algoritma_pencocokan_variabel as cw
-import aturan_pencocokan as ap
+from inti import algoritma_pencocokan_variabel as cw
+from inti import aturan_pencocokan as ap
 from app_lib import backend_variabel as bv
 from app_lib import klasifikasi_saran as ks
 from app_lib import konteks, wording
 from app_lib.mesin_decode import decode_survei
-import db_koneksi_jawaban
+from inti import db_koneksi_jawaban
 from evaluasi.ukur_asisten import nilai
 from app_lib.asisten_bantuan import ROOT, buat_pencari, judul_polos, muat_contoh_tanya, muat_panduan, periksa_alamat
 from app_lib.db_helpers import jalankan_query as q
@@ -192,11 +191,12 @@ def test_demo_menolak_alamat_internal(alamat):
         periksa_alamat(alamat, publik=True)
 
 
-def test_opini_publik_memakai_mesin_yang_sama():
-    ap.simpan_aktif(ap.muat_bawaan("opini_publik").mentah)
-    assert cw.skor_kemiripan_aman_topik("seberapa puas anda dengan kerja bupati?", "seberapa puas anda dengan kerja gubernur?") == 0
-    assert cw.skor_kemiripan_aman_topik("seberapa puas anda dengan kerja bupati?", "seberapa puas anda dengan kerja walikota?") == 1
-    assert dataclasses.asdict(ap.aktif())["nama"] == "Opini publik"
+def test_bidang_lain_memakai_mesin_yang_sama():
+    ap.simpan_aktif(ap.muat_bawaan("survei_merek").mentah)
+    assert ap.aktif().nama == "Survei merek"
+    assert cw.skor_kemiripan_aman_topik("seberapa puas anda dengan rasa kopi ini?", "seberapa puas anda dengan harga kopi ini?") == 0
+    assert cw.skor_kemiripan_aman_topik("di mana anda membeli kopi?", "di mana anda beli kopi?") == 1
+    assert ekstrak_info_entitas("Apakah Anda pernah membeli Kopi Pagi?")["entitas"].lower() == "kopi pagi"
 
 
 def test_contoh_punya_empat_keadaan():

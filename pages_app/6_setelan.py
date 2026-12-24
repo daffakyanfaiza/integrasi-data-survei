@@ -2,7 +2,7 @@ import json
 
 import streamlit as st
 
-import aturan_pencocokan as ap
+from inti import aturan_pencocokan as ap
 from app_lib import konteks
 from app_lib.preferensi import muat_preferensi, simpan_preferensi_key
 from app_lib.ui_theme import header_dengan_logo, inject_custom_css

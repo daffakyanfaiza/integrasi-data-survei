@@ -9,9 +9,9 @@ FOLDER_APP = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 if FOLDER_APP not in sys.path:
     sys.path.insert(0, FOLDER_APP)
 
-import algoritma_pencocokan_variabel as cw
-import db_koneksi
-import db_koneksi_jawaban
+from inti import algoritma_pencocokan_variabel as cw
+from inti import db_koneksi
+from inti import db_koneksi_jawaban
 
 POLA_KOLOM_KUESIONER = re.compile(r"nomor\s*kuesioner", re.IGNORECASE)
 

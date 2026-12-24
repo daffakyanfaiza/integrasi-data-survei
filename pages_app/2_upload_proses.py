@@ -7,7 +7,7 @@ import streamlit as st
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from app_lib.db_helpers import jalankan_query, jalankan_perintah, cari_id_survei_kosong_terkecil, opsi_survei_lengkap, label_survei_lengkap
-import algoritma_pencocokan_variabel as cw
+from inti import algoritma_pencocokan_variabel as cw
 from app_lib import konteks
 from app_lib.backend_variabel import proses_file_baru
 from app_lib.wording import pilih_wording, simpan_baku

@@ -57,8 +57,8 @@ Anda ingin membandingkan kepuasan angkutan umum tahun 2023 dan 2024.
 
 ## Kasus 8: memakai aplikasi untuk bidang lain
 Anda punya survei kepuasan merek minuman, bukan layanan publik.
-1. Di **Setelan**, unduh aturan aktif sebagai titik awal.
-2. Ganti topiknya. Contohnya kelompok aspek berisi HARGA, RASA, dan KEMASAN.
+1. Di **Setelan**, pilih aturan bawaan **Survei merek**, lalu unduh sebagai titik awal.
+2. Sesuaikan topiknya. Contohnya kelompok aspek berisi HARGA, RASA, dan KEMASAN.
 3. Sesuaikan pola entitas, misalnya "pernah membeli" untuk nama merek.
 4. Unggah, lalu proses satu survei sebagai percobaan.
 5. Catat tebakan yang salah, perbaiki aturannya, lalu jalankan Re-scan sampai hasilnya memuaskan.

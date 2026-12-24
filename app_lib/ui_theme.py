@@ -531,7 +531,7 @@ KEGUNAAN_HALAMAN = {
     "Review Pencocokan": "Tempat memutuskan tebakan sistem: apakah kolom ini sama dengan variabel yang sudah ada, atau pertanyaan baru.",
     "Evaluasi Entitas": "Untuk pertanyaan yang sama yang ditanyakan tentang banyak nama, misalnya kepuasan terhadap Klinik Sehati, "
                         "Aplikasi SiapWarga, dan seterusnya. Kalimatnya hampir kembar, jadi yang dicocokkan adalah namanya. "
-                        "Bisa dipakai untuk layanan, merek, produk, atau tokoh.",
+                        "Bisa dipakai untuk layanan, merek, produk, atau instansi.",
     "Decode Data": "Mengubah kode angka jawaban responden menjadi teks, lalu menyatukannya lintas survei berdasarkan variabel yang sudah disepakati.",
     "Kelola variabel": "Melihat variabel mana ada di survei mana, dan merapikannya: ganti nama, gabungkan, atau pisahkan.",
     "Kelola Survei": "Mengubah keterangan survei, melengkapi teks pertanyaan yang terpotong, atau menghapus survei.",

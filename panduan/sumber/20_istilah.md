@@ -10,7 +10,7 @@
 - **Kandidat**: variabel yang disarankan untuk satu kolom.
 - **Induk dan anak**: pertanyaan utama dan kolom lanjutannya, misalnya "Lainnya, sebutkan".
 - **SET**: beberapa kolom untuk satu pertanyaan yang boleh dijawab lebih dari satu.
-- **Entitas**: nama yang dinilai responden, misalnya layanan, merek, atau tokoh.
+- **Entitas**: nama yang dinilai responden, misalnya layanan, merek, atau instansi.
 - **PII**: data pribadi, misalnya nama dan nomor telepon responden.
 - **Wording**: teks pertanyaan lengkap seperti di kuesioner.
 - **Topik**: hal yang dibahas kalimat, misalnya biaya. Dipakai untuk mencegah salah gabung.
@@ -74,11 +74,13 @@ Kedua berkas adalah database SQLite, dan bisa dibuka dengan program seperti DB B
 |---|---|
 | `app.py` | Titik masuk dan daftar halaman |
 | `pages_app/` | Satu berkas untuk satu halaman |
-| `app_lib/` | Penyimpanan, penarikan jawaban, asisten, tampilan |
+| `inti/` | Mesin pencocokan, pembaca aturan, koneksi dan skema database |
+| `app_lib/` | Alur kerja, penarikan jawaban, asisten, klasifikasi saran, tampilan |
 | `aturan/` | Aturan pencocokan bawaan |
 | `panduan/` | Buku ini dan naskahnya |
 | `demo/` | Pembuat data contoh |
 | `evaluasi/` | Pengukuran ketepatan |
 | `tests/` | Pengujian otomatis |
+| `alat/` | Penyusun buku panduan dan pengambil gambarnya |
 | `contoh_format/` | Contoh berkas survei dan wording |
 | `data_lokal/` | Data Anda, tidak ikut ke GitHub |

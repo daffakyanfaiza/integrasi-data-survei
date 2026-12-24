@@ -4,8 +4,8 @@ import os
 import pandas as pd
 import streamlit as st
 
-import algoritma_pencocokan_variabel as cw
-import aturan_pencocokan as ap
+from inti import algoritma_pencocokan_variabel as cw
+from inti import aturan_pencocokan as ap
 from app_lib import konteks
 from app_lib.ui_theme import header_dengan_logo, inject_custom_css
 

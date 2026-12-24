@@ -6,13 +6,13 @@ menjadi JENIS pertanyaan (KEPUASAN) dan ENTITAS (PUSKESMAS MELATI), lalu digabun
 berdasarkan keduanya.
 
 Polanya berasal dari bagian ``evaluasi_entitas`` pada berkas aturan. Entitas bisa berupa layanan,
-merek, produk, instansi, atau tokoh, tergantung bidang surveinya.
+merek, produk, atau instansi, tergantung bidang surveinya.
 """
 import bisect
 import re
 from collections import defaultdict
 
-import aturan_pencocokan
+from inti import aturan_pencocokan
 
 POLA_LN_SUFFIX = re.compile(r"(?i)^(.+?)LN\d*$")
 

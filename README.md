@@ -1,104 +1,215 @@
 # Integrasi Data Survei
 
-Menyatukan banyak survei yang menanyakan hal sama dengan cara berbeda.
+[![Uji](https://github.com/daffakyanfaiza/integrasi-data-survei/actions/workflows/uji.yml/badge.svg)](https://github.com/daffakyanfaiza/integrasi-data-survei/actions/workflows/uji.yml)
 
-**[Coba aplikasinya](https://integrasi-data-survei-pehkkmi4xrfmqbrwlfpw2y.streamlit.app/)** (tekan **Muat contoh data** di Beranda) · [Buku panduan (PDF)](panduan/Panduan.pdf)
+Aplikasi untuk menyatukan banyak data survei yang menanyakan hal sama, tetapi dengan kode kolom dan kalimat yang berbeda-beda.
 
-![Beranda](docs/beranda.png)
+**[Coba aplikasinya](https://integrasi-data-survei-pehkkmi4xrfmqbrwlfpw2y.streamlit.app/)** · **[Buku panduan (PDF)](panduan/Panduan.pdf)** · [Asal-usul](#asal-usul) · [Cara kerja](#cara-kerja) · [Seberapa akurat](#seberapa-akurat) · [Memasang sendiri](#memasang-di-komputer-sendiri)
 
-## Masalahnya
+![Halaman Beranda](docs/beranda.png)
 
-Lembaga survei biasanya menyimpan puluhan data lama yang sulit digabung. Kode kolomnya berbeda, dan pertanyaan yang sama ditulis dengan kalimat berbeda:
+> **In English:** a Streamlit app that harmonizes survey datasets whose column codes and question wording differ. It suggests which columns ask the same thing, lets a person review the uncertain ones, merges the answers into one database, and classifies open-ended responses with machine learning. All data here is fictional.
 
-| Survei | Kode | Pertanyaan |
+## Masalah yang diselesaikan
+
+Satu pertanyaan bisa ditulis berbeda di tiap survei:
+
+| Survei | Kode kolom | Pertanyaan |
 |---|---|---|
 | Kota Nirmala 2023 | `Q8` | Seberapa puas Ibu/Bapak dengan ketepatan waktu angkutan umum? |
 | Kota Arunika 2024 | `C_1` | Seberapa puas Anda dengan ketepatan waktu transportasi umum? |
 | Kota Nirmala 2025 | `V4` | Seberapa puas Anda dengan angkutan umum yang datang tepat waktu? |
 
-Mencocokkannya satu per satu untuk ratusan kolom melelahkan dan rawan salah. Kemiripan teks saja juga tidak cukup: "biaya angkutan" dan "keamanan angkutan" hampir kembar hurufnya, padahal pertanyaannya berbeda.
+Akibatnya:
 
-## Yang dilakukan aplikasi ini
+- **Data lama menganggur.** Datanya ada, tetapi tidak bisa dibandingkan antar tahun atau antar kota.
+- **Mencocokkannya melelahkan.** Satu survei bisa punya ratusan kolom, dan semuanya harus dibaca satu per satu.
+- **Kemiripan teks saja menjebak.** "Biaya angkutan umum" dan "keamanan angkutan umum" hampir kembar hurufnya, padahal pertanyaannya berbeda. Salah gabung merusak data tanpa terlihat.
 
-1. **Menebak** kolom mana yang menanyakan hal sama, dari kemiripan teks, sinonim, dan pengaman topik.
-2. **Meminta manusia memutuskan** yang meragukan, dengan lima kandidat teratas dan riwayat yang bisa dibatalkan.
-3. **Menyatukan jawaban** responden ke satu database format panjang.
+## Asal-usul
 
-Fitur lain:
+Proyek ini berawal dari magang saya. Di sana ada banyak data survei lama yang jarang dipakai lagi, karena kode dan kalimat pertanyaannya tidak seragam. Saya membuat sistem untuk mengumpulkannya ke satu database, supaya datanya bisa dipakai kembali.
 
-- **Evaluasi Entitas** untuk pertanyaan yang diulang bagi banyak nama (layanan, merek, produk, tokoh).
-- **Aturan yang bisa diganti** lewat JSON, tanpa mengubah kode. Tersedia contoh untuk [layanan publik dan opini publik](aturan/).
-- **Berkas wording** untuk label yang terpotong 256 karakter di SPSS, dalam format apa pun ([contoh](contoh_format/)).
-- **Deteksi data pribadi**, supaya nama dan nomor telepon tidak ikut tergabung.
-- **Klasifikasi saran tertulis** dengan *machine learning*: jawaban bebas responden dikelompokkan otomatis, yang meragukan diperiksa manusia, dan koreksinya dipakai melatih ulang.
-- **[Buku panduan PDF](panduan/Panduan.pdf)** bergambar, disusun dari naskah di `panduan/sumber/` dengan `alat/buat_panduan.py`.
-- **Asisten bantuan** yang mencari jawaban langsung di PDF itu dan menampilkan halamannya, dengan BM25 dan model yang belajar dari contoh pertanyaan. Bisa tanpa AI, atau memakai model Anda sendiri.
+Versi di repo ini disusun ulang sebagai portofolio, dengan izin tempat magang. Yang berubah dari versi awalnya:
 
-![Review](docs/review.png)
+- **Tidak ada data asli.** Semua survei, kota, layanan, responden, dan jawaban di repo ini karangan.
+- **Tidak terikat satu bidang.** Istilah khusus dipindahkan ke berkas aturan, jadi mesinnya bisa dipakai untuk survei lain.
+- **Ditambah** klasifikasi saran tertulis, pengukuran akurasi, dan mode demo untuk umum. Asisten dan buku panduannya disusun ulang.
 
-![Halaman Saran tertulis](docs/saran.png)
+## Cobalah dalam lima menit
 
-## Seberapa akurat?
+1. Buka [aplikasinya](https://integrasi-data-survei-pehkkmi4xrfmqbrwlfpw2y.streamlit.app/), lalu tekan **Muat contoh data**. Empat survei fiktif akan muncul, dari yang sudah selesai sampai yang belum diproses.
+2. Buka **Review Pencocokan** dan pilih survei *Indeks Pelayanan Sagara*. Lihat tebakan sistem, skornya, dan kandidatnya.
+3. Buka **Decode Data > Lihat Database** untuk melihat jawaban dari beberapa survei dalam satu tabel.
+4. Buka **Saran tertulis** untuk melihat jawaban bebas yang dikelompokkan otomatis.
+5. Buka **Cara kerja & akurasi**, lalu bandingkan dua kalimat buatan Anda sendiri.
 
-| Varian | Presisi (uji) | Cakupan otomatis (uji) | Cakupan + review (uji) |
+Tiap pengunjung mendapat ruang data sementara sendiri. Jangan mengunggah data asli ke demo ini.
+
+## Cara kerja
+
+```mermaid
+flowchart LR
+    A[Berkas survei<br/>SPSS, Excel, CSV] --> B[Kenali jenis kolom<br/>pisahkan data pribadi]
+    B --> C[Bandingkan dengan<br/>variabel yang ada]
+    C --> D{Seberapa mirip?}
+    D -->|skor 0,8 ke atas| E[Saran: cocok]
+    D -->|0,5 sampai 0,8| F[Saran: ragu]
+    D -->|di bawah 0,5| G[Saran: variabel baru]
+    E --> H[Manusia memutuskan]
+    F --> H
+    G --> H
+    H --> I[(Database gabungan)]
+    I --> J[Unduh CSV atau Excel]
+    I --> K[Kelompokkan<br/>saran tertulis]
+```
+
+Skornya dihitung dalam tiga langkah:
+
+1. **Bersihkan.** Kode, nama daerah, dan sapaan dibuang. Kata yang searti disamakan, misalnya "tarif" dan "biaya".
+2. **Periksa topik.** Bila satu kalimat membahas *biaya* dan yang lain *waktu*, skornya dipaksa 0, semirip apa pun kalimatnya.
+3. **Ukur kemiripan.** Tiap kolom dipasangkan dengan paling banyak satu variabel, mendahulukan skor tertinggi.
+
+Tidak ada kolom yang digabung tanpa persetujuan. Sistem hanya memberi saran, dan keputusan bisa dibatalkan lewat mode **Riwayat**.
+
+![Kandidat pasangan untuk satu kolom](docs/review.png)
+
+## Fitur
+
+| Halaman | Kegunaan |
+|---|---|
+| **Upload & proses** | Membaca SPSS, Excel, dan CSV. Label SPSS yang terpotong di 256 karakter bisa dilengkapi dengan berkas teks kuesioner |
+| **Review Pencocokan** | Meninjau tebakan satu per satu atau sekaligus, dengan riwayat dan pembatalan |
+| **Evaluasi Entitas** | Menangani pertanyaan yang diulang untuk banyak nama, misalnya kepuasan pada layanan A, B, dan C |
+| **Decode Data** | Menerjemahkan kode angka menjadi teks dan menyatukannya lintas survei |
+| **Saran tertulis** | Mengelompokkan jawaban bebas dengan *machine learning*, dan belajar dari koreksi pengguna |
+| **Kelola variabel** | Mengganti nama, menggabung, dan memisah variabel |
+| **Pemeriksaan data** | Mencari hal janggal, misalnya satu variabel yang diisi dua pertanyaan |
+| **Setelan** | Mengganti [aturan pencocokan](aturan/) lewat JSON, tanpa mengubah kode. Tersedia contoh untuk layanan publik dan survei merek |
+| **Asisten bantuan** | Mencari jawaban di buku panduan dan menampilkan halamannya. Bisa tanpa AI, atau dengan model sendiri lewat Ollama, LM Studio, atau berkas GGUF |
+
+### Mengelompokkan saran tertulis
+
+Jawaban seperti "antre di puskesmas terlalu lama" masuk ke kategori *Waktu dan antrean*. Yang meragukan ditandai untuk diperiksa, dan koreksinya dipakai melatih ulang model.
+
+![Hasil pengelompokan saran](docs/saran.png)
+
+### Asisten yang menjawab dari buku panduan
+
+![Asisten menampilkan halaman panduan](docs/asisten.png)
+
+## Buku panduan
+
+[`panduan/Panduan.pdf`](panduan/Panduan.pdf) menjelaskan semua halaman dengan gambar bernomor. Yang sering dicari:
+
+| Ingin tahu tentang | Bab |
+|---|---|
+| Mencoba aplikasi dari nol | 1. Mulai cepat |
+| Letak sebuah fitur | 2. Peta aplikasi |
+| Mengunggah dan menyiapkan berkas | 4. Upload & proses |
+| Memutuskan kolom yang meragukan | 5. Review Pencocokan, 20. Cara kerja yang disarankan |
+| Kenapa sistem menebak begitu | 14. Cara kerja mesin pencocokan |
+| Masalah dan pesan di layar | 16. Memecahkan masalah, 17. Arti pesan di layar |
+| Contoh lengkap dari awal sampai akhir | 18. Contoh kasus |
+
+PDF ini disusun dari naskah di [`panduan/sumber/`](panduan/sumber/). Untuk menyusunnya ulang: `pip install reportlab pillow`, lalu `python alat/buat_panduan.py`.
+
+## Seberapa akurat
+
+Semua angka berasal dari data karangan saya. Anggap sebagai gambaran sumbangan tiap komponen, bukan jaminan untuk survei lain.
+
+### Pencocokan pertanyaan
+
+Diukur pada 15 pasangan yang ditulis setelah aturannya selesai. Aturannya tidak disetel lagi sesudahnya.
+
+| Cara | Presisi | Cakupan otomatis | Cakupan + tinjauan manusia |
 |---|---|---|---|
 | Kemiripan teks saja | 80% (8/10) | 53% (8/15) | 87% |
 | + sinonim | 75% (9/12) | 60% (9/15) | 87% |
 | + pengaman topik | 89% (8/9) | 53% (8/15) | 93% |
-| Lengkap | 90% (9/10) | 60% (9/15) | 93% |
+| **Lengkap** | **90% (9/10)** | **60% (9/15)** | **93%** |
 
-*Presisi*: dari yang dicocokkan otomatis, berapa yang benar. *Cakupan*: dari pasangan yang seharusnya ada, berapa yang tertangkap.
-
-**Batasannya.** Datanya fiktif, kecil (15 pasangan pada data uji), dan ditulis oleh pembuat aplikasi ini. Data uji ditulis setelah aturannya selesai, dan aturannya tidak disetel lagi sesudahnya. Anggap angka ini sebagai gambaran sumbangan tiap komponen, bukan jaminan untuk survei lain. Hasil lengkap: `python -m evaluasi.ukur`.
+*Presisi*: dari yang dicocokkan otomatis, berapa yang benar. *Cakupan*: dari pasangan yang seharusnya ada, berapa yang tertangkap. Presisi diutamakan, karena salah gabung lebih sulit ditemukan daripada pasangan yang terlewat.
 
 ### Bagian machine learning
 
 | Tugas | Pembanding sederhana | Model yang dipakai |
 |---|---|---|
-| Kategori saran tertulis (90 kalimat uji) | 56% (kata kunci) | 80% (TF-IDF kata + potongan huruf, regresi logistik) |
-| Subbab yang tepat di urutan pertama (40 pertanyaan uji) | 40% (BM25) | 72% (BM25 + regresi logistik) |
+| Kategori saran tertulis, 90 kalimat uji | 56% (kata kunci) | **80%** (TF-IDF kata + potongan huruf, regresi logistik) |
+| Subbab panduan yang tepat di urutan pertama, 40 pertanyaan uji | 40% (BM25) | **72%** (BM25 + regresi logistik) |
 
-Semua kalimat latih dan ujinya karangan saya. Sebagian contoh latih ditulis setelah saya melihat kesalahan versi pertama pada data uji, jadi angka ini cenderung optimistis. Hitung ulang dengan `python -m evaluasi.ukur_saran` dan `python -m evaluasi.ukur_asisten`.
+Sebagian contoh latih ditulis setelah saya melihat soal ujinya, jadi kedua angka ini cenderung optimistis.
 
-## Mencoba di komputer sendiri
+Hitung ulang dengan `python -m evaluasi.ukur`, `python -m evaluasi.ukur_saran`, dan `python -m evaluasi.ukur_asisten`.
+
+### Keterbatasan
+
+- Topik yang tidak ada di berkas aturan tidak terlindungi. Contohnya, pertanyaan tentang *kebersihan* angkutan masih dicocokkan ke *biaya* angkutan.
+- Kalimat yang maksudnya sama tetapi hampir tidak punya kata yang sama akan dianggap berbeda.
+- Data pribadi dikenali dari label kolomnya, bukan dari isinya.
+- Tiap saran tertulis hanya masuk ke satu kategori.
+- Aplikasi dirancang untuk satu peninjau pada satu waktu.
+
+## Memasang di komputer sendiri
+
+Perlu Python 3.10 atau lebih baru.
 
 ```bash
+git clone https://github.com/daffakyanfaiza/integrasi-data-survei.git
+cd integrasi-data-survei
 pip install -r requirements.txt
 streamlit run app.py
 ```
 
-Lalu tekan **Muat contoh data** di Beranda. Perlu Python 3.10 atau lebih baru.
+Data tersimpan di folder `data_lokal/` di komputer Anda, dan tidak ikut ke GitHub.
 
-| Opsional | Caranya |
+| Tambahan | Caranya |
 |---|---|
-| Enkripsi database | `pip install -r requirements-enkripsi.txt`, lalu buat `data_lokal/db_key.txt` berisi sandi sebelum memakai aplikasi |
+| Mengunci database dengan sandi | `pip install -r requirements-enkripsi.txt`, lalu buat `data_lokal/db_key.txt` berisi sandi **sebelum** aplikasi dipakai |
 | Asisten dengan Ollama atau LM Studio | Nyalakan servernya, lalu isi alamatnya di Asisten bantuan |
-| Asisten dengan berkas GGUF | `pip install -r requirements-llm.txt`, lalu unggah modelnya di Asisten bantuan |
+| Asisten dengan berkas GGUF | `pip install -r requirements-llm.txt`, lalu pilih modelnya di Asisten bantuan |
 
-## Memasang di Streamlit Community Cloud
+### Menyiapkan berkas survei
 
-1. Dorong repo ini ke GitHub.
-2. Buat aplikasi baru di share.streamlit.io, pilih repo ini dan berkas `app.py`.
-3. Di **Advanced settings > Secrets**, isi `MODE_DEMO = "1"`.
+- **SPSS (`.sav`)**: langsung dipakai. Kode, label, dan arti jawabannya dibaca otomatis.
+- **Excel atau CSV**: baris 1 kode kolom, baris 2 teks pertanyaan, baris 3 dan seterusnya jawaban.
 
-`MODE_DEMO` wajib untuk pemakaian umum. Dengan itu tiap pengunjung mendapat database sementaranya sendiri, dan unggahan model serta aturan dimatikan. Tanpa itu, semua pengunjung berbagi satu database.
+Contohnya ada di [`contoh_format/`](contoh_format/).
 
-## Susunan kode
+<details>
+<summary>Memasang untuk umum di Streamlit Community Cloud</summary>
+
+1. *Fork* repo ini, lalu buat aplikasi baru di [share.streamlit.io](https://share.streamlit.io) dengan berkas utama `app.py`.
+2. Di **Advanced settings > Secrets**, isi `MODE_DEMO = "1"`.
+
+`MODE_DEMO` wajib untuk pemakaian umum. Dengan itu tiap pengunjung mendapat database sementaranya sendiri, dan pengunggahan model serta aturan dimatikan. Tanpa itu, semua pengunjung berbagi satu database.
+
+</details>
+
+## Susunan repo
 
 | Lokasi | Isi |
 |---|---|
-| `algoritma_pencocokan_variabel.py` | Membersihkan label, mengenali jenis kolom, mengukur kemiripan |
-| `cocokkan_survei_ke_master.py` | Alur satu survei dari berkas sampai antrian review |
-| `aturan_pencocokan.py`, `aturan/` | Aturan per bidang survei |
-| `app_lib/` | Penyimpanan, evaluasi entitas, penarikan jawaban, asisten, tampilan |
-| `pages_app/` | Halaman Streamlit |
-| `demo/`, `evaluasi/`, `tests/` | Data fiktif, pengukuran akurasi, pengujian |
+| `app.py` | Titik masuk dan daftar halaman |
+| `pages_app/` | Satu berkas untuk satu halaman |
+| `inti/` | Mesin pencocokan, pembaca aturan, koneksi dan skema database |
+| `app_lib/` | Alur kerja, penarikan jawaban, klasifikasi saran, asisten, tampilan |
+| `aturan/` | Aturan pencocokan per bidang survei |
+| `demo/` | Pembuat survei fiktif, data latih, dan data uji saran |
+| `evaluasi/` | Pengukuran akurasi dan hasilnya |
+| `panduan/` | Buku panduan dan naskahnya |
+| `alat/` | Penyusun buku panduan dan pengambil gambarnya |
+| `tests/` | Pengujian otomatis, dijalankan di setiap push |
+
+Menjalankan pengujian:
 
 ```bash
 pip install -r requirements-dev.txt
 pytest
 ```
 
-## Asal-usul
+Dibuat dengan Python, Streamlit, SQLite, pandas, dan scikit-learn.
 
-Dikembangkan dari sistem yang saya buat saat magang, dengan izin. Untuk versi ini, data, contoh, dan panduannya dibuat baru, dan aturannya disusun ulang. Semua kota, layanan, dan responden di repo ini karangan.
+## Penulis
+
+**Daffa Kyanfaiza** · [GitHub](https://github.com/daffakyanfaiza)

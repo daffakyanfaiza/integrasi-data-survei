@@ -15,7 +15,7 @@ from app_lib.backend_variabel import rescan_antrian_belum, perbarui_label_dari_w
 from app_lib.mesin_decode import hapus_data_decode
 from app_lib import konteks
 from app_lib.wording import muat_wording, pilih_wording, simpan_baku
-import algoritma_pencocokan_variabel as cw
+from inti import algoritma_pencocokan_variabel as cw
 
 inject_custom_css()
 header_dengan_logo("Kelola Survei", "Lengkapi teks pertanyaan, ubah metadata, dan hapus survei")

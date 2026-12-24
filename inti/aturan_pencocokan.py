@@ -1,7 +1,7 @@
 """Aturan pencocokan yang bisa diganti tanpa mengubah kode.
 
 Setiap bidang survei punya istilah sendiri. Di survei layanan publik, "biaya" dan "waktu tunggu"
-tidak boleh tertukar; di survei opini publik, "bupati" dan "gubernur". Pengetahuan semacam itu
+tidak boleh tertukar; di survei merek, "harga" dan "rasa". Pengetahuan semacam itu
 disimpan sebagai berkas JSON di folder ``aturan/``. Format lengkapnya ada di ``aturan/README.md``.
 """
 import json

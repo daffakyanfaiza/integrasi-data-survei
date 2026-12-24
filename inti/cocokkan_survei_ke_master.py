@@ -10,9 +10,9 @@ from collections import defaultdict
 from dataclasses import dataclass, field
 from typing import Any, Callable, Optional
 
-import algoritma_pencocokan_variabel as cw
-import aturan_pencocokan
-import db_koneksi
+from inti import algoritma_pencocokan_variabel as cw
+from inti import aturan_pencocokan
+from inti import db_koneksi
 from app_lib.mesin_entitas import adalah_evaluasi_entitas
 
 AMBANG_LABEL_TERPOTONG = 240  # SPSS memotong label pada 256 karakter

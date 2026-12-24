@@ -43,7 +43,7 @@ _PADANAN = {
     "upload": "unggah", "error": "gagal", "eror": "gagal", "rename": "ganti nama", "undo": "batalkan riwayat", "salah": "batalkan",
     "delete": "hapus", "merge": "gabung", "gabungin": "gabung", "satukan": "gabung", "split": "pisah", "pisahin": "pisah",
     "acc": "setujui", "approve": "setujui", "decode": "tarik jawaban", "export": "ekspor", "download": "unduh",
-    "merek": "entitas", "brand": "entitas", "tokoh": "entitas", "produk": "entitas", "terpotong": "wording", "kepotong": "wording",
+    "merek": "entitas", "brand": "entitas", "instansi": "entitas", "produk": "entitas", "terpotong": "wording", "kepotong": "wording",
     "pribadi": "pii", "privasi": "pii", "rule": "aturan", "topik": "aturan", "ambang": "skor", "threshold": "skor",
     "backup": "cadangkan", "password": "sandi", "enkripsi": "sandi mengunci", "refresh": "muat ulang", "rescan": "scan", "stop": "batalkan",
     "akurat": "akurasi ketepatan", "instal": "pasang menjalankan", "install": "pasang menjalankan", "cancel": "batalkan", "restore": "pulihkan",

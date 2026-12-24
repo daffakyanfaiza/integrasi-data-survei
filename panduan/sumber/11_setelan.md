@@ -8,7 +8,7 @@ Tiap bidang survei punya istilah sendiri. Aturan pencocokan berisi istilah itu, 
 1. Aturan yang sedang aktif, beserta jumlah topik, sinonim, dan pola entitasnya.
 2. **Lihat isinya**.
 3. **Unduh sebagai titik awal** untuk membuat aturan sendiri.
-4. **Ganti ke aturan bawaan**. Tersedia aturan untuk kepuasan layanan publik dan opini publik.
+4. **Ganti ke aturan bawaan**. Tersedia aturan untuk kepuasan layanan publik dan survei merek.
 5. **Pakai aturan ini**.
 6. **Tampilkan penjelasan tambahan di Kelola survei** untuk menampilkan atau menyembunyikan keterangan panjang di halaman itu.
 

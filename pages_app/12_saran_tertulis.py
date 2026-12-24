@@ -4,7 +4,7 @@ import altair as alt
 import pandas as pd
 import streamlit as st
 
-import db_koneksi_jawaban
+from inti import db_koneksi_jawaban
 from app_lib import klasifikasi_saran as ks
 from app_lib.db_helpers import jalankan_query
 from app_lib.ui_theme import header_dengan_logo, inject_custom_css, set_notifikasi, tampilkan_notifikasi

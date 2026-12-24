@@ -16,10 +16,10 @@ import os
 import sys
 from unittest import mock
 
-import algoritma_pencocokan_variabel as cw
-import aturan_pencocokan
+from inti import algoritma_pencocokan_variabel as cw
+from inti import aturan_pencocokan
 from app_lib.mesin_entitas import adalah_evaluasi_entitas
-from cocokkan_survei_ke_master import cocokkan_ke_master
+from inti.cocokkan_survei_ke_master import cocokkan_ke_master
 from demo.bank_soal import SURVEI
 from evaluasi.bank_uji import SURVEI_E
 

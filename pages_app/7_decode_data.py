@@ -15,8 +15,8 @@ from app_lib.ui_theme import (
     mulai_job_latar, ambil_hasil_job, set_notifikasi, dismiss_notifikasi, tampilkan_notifikasi,
 )
 from app_lib.mesin_decode import decode_survei, status_data_decode, hapus_data_decode
-import algoritma_pencocokan_variabel as cw
-import db_koneksi_jawaban
+from inti import algoritma_pencocokan_variabel as cw
+from inti import db_koneksi_jawaban
 from app_lib import konteks
 
 inject_custom_css()

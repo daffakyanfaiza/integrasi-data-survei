@@ -50,7 +50,7 @@ Mengelola antrian dan menandai survei selesai | tandai selesai; hapus antrian; b
 Proses ulang antrian (Re-scan) | rescan; re-scan itu apa; hitung ulang skor; habis menyetujui survei lain perlu apa; setelah aturan diganti
 Mengunduh daftar keputusan ke Excel | export hasil review; download keputusan; laporan pencocokan ke excel
 Kegunaan halaman Evaluasi Entitas | evaluasi entitas itu apa; kapan pakai evaluasi entitas; entitas maksudnya apa
-Pertanyaan apa saja yang masuk ke sini | contoh pertanyaan entitas; pertanyaan tentang tokoh; pertanyaan kepuasan merek masuk mana; jenis kepuasan pernah pakai rekomendasi
+Pertanyaan apa saja yang masuk ke sini | contoh pertanyaan entitas; pertanyaan tentang instansi; pertanyaan kepuasan merek masuk mana; jenis kepuasan pernah pakai rekomendasi
 Membaca angka di bagian atas | angka lintas survei; angka ganda satu survei tidak dikenali; ringkasan evaluasi entitas
 Menggabungkan entitas yang sama dari beberapa survei | gabung jadi satu variabel; satukan klinik yang sama; gabung semua yang tercentang
 Gabung atau pisah entitas | nama sama provinsi beda; digabung atau dipisah; kapan harus pisah per survei
@@ -91,7 +91,7 @@ Mengubah nama, waktu, atau wilayah survei | edit survei; ganti nama survei; isi 
 Menghapus survei | hapus survei permanen; buang survei; survei dobel mau dihapus
 Menjalankan pemeriksaan data | cara cek data; jalankan semua pemeriksaan; validasi data
 Arti tiap pemeriksaan dan cara memperbaikinya | pemeriksaan merah; topik bentrok; alias ganda; hasil pemeriksaan bermasalah; apa saja yang dicek
-Mengganti aturan pencocokan | pilih aturan; aturan opini publik; ubah aturan; setelan aturan
+Mengganti aturan pencocokan | pilih aturan; aturan survei merek; ubah aturan; setelan aturan
 Membuat aturan sendiri | bikin aturan json; upload aturan; aturan untuk bidang saya
 Isi berkas aturan | format json aturan; topik sinonim pola entitas; ubah ambang skor; kata kunci pii diatur di mana
 Mode terang dan gelap | tema gelap; ganti tampilan; tampilannya terlalu terang; ubah tema

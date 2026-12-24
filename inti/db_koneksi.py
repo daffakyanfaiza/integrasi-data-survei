@@ -7,7 +7,7 @@ import os
 import sqlite3
 
 from app_lib import konteks
-from skema import SKEMA_JAWABAN, SKEMA_SURVEI
+from inti.skema import SKEMA_JAWABAN, SKEMA_SURVEI
 
 _sudah_disiapkan = set()
 

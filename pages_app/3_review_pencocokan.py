@@ -17,7 +17,7 @@ from app_lib.ui_theme import (
     mulai_job_latar, ambil_hasil_job, konfirmasi_ketik_nama,
     set_notifikasi, dismiss_notifikasi, tampilkan_notifikasi,
 )
-import algoritma_pencocokan_variabel as cw
+from inti import algoritma_pencocokan_variabel as cw
 from app_lib import konteks
 
 inject_custom_css()
